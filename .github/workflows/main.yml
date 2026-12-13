@@ -159,6 +159,6 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
             --title "Dopamine roothide ${VERSION}" \
-            --notes "Automated build from GitHub Actions run ${GITHUB_RUN_ID}. Download the .ipa or .tipa directly from Assets." \
-            --prerelease
+            --notes "Automated fork build from GitHub Actions run ${GITHUB_RUN_ID} (upstream source ${VERSION}). This is not an official upstream stable release. Download the .ipa or .tipa directly from Assets." \
+            --latest
           echo "Download directly from: https://github.com/${GITHUB_REPOSITORY}/releases/tag/${tag}" >> "$GITHUB_STEP_SUMMARY"
